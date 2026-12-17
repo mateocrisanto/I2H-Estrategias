@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mateocrisanto.github.io/I2H-Estrategias/
+Sitemap: https://mateocrisanto.github.io/I2H-Estrategias/sitemap.xml
