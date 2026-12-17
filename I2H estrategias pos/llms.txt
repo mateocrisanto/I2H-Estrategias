@@ -1,0 +1,18 @@
+# Interact2Hack 2027 — Sitio de Campaña Académica
+
+> Sitio de campaña digital para Interact2Hack 2027 (hackathon de 32 horas organizado por Diseño de Medios Interactivos de la USFQ y NESTLab). Nota: Este sitio es un proyecto académico y no es el canal oficial.
+
+## Datos clave del evento
+- Nombre: Interact2Hack 2027 (3.ª edición)
+- Duración: 32 horas
+- Fechas del evento: 19 al 21 de febrero de 2027
+- Lugar: Campus Cumbayá, Universidad San Francisco de Quito (USFQ), Ecuador
+- Early Bird: 5 al 20 de enero de 2027
+- Inscripción general: desde el 21 de enero de 2027
+- Costo de pre-registro en este sitio: $0 (sin cobros)
+
+## Páginas principales
+- Inicio: https://mateocrisanto.github.io/I2H-Estrategias/
+- Embudo Universitario: uni-atraccion.html, uni-interes.html, uni-decision.html, uni-accion.html
+- Embudo Colegio: cole-atraccion.html, cole-interes.html, cole-decision.html, cole-accion.html
+- Confirmación: gracias.html
