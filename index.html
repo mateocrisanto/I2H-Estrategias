@@ -6,7 +6,11 @@
   <title>Interact2Hack 2027 | Hackathon de 32 horas en USFQ Cumbayá</title>
   <meta name="description" content="Campaña promocional de Interact2Hack 2027 (19 al 21 de febrero de 2027, USFQ Cumbayá). Conoce fechas, Early Bird (5 al 20 de enero) e inscripción general desde el 21 de enero." />
   <link rel="canonical" href="https://mateocrisanto.github.io/I2H-Estrategias/" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f19'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%2338bdf8'%3EI2H%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="assets/icon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Sora:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/brand.css" />
 
   <!-- Google Tag Manager (GTM-NM3NTRS7) -->
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NM3NTRS7"></script>
@@ -101,195 +105,186 @@
     ]
   }
   </script>
-
-  <style>
-    :root {
-      --bg: #0b0f19;
-      --surface: #131a2a;
-      --surface-alt: #1b253b;
-      --text: #f3f6fc;
-      --muted: #b8c4d9;
-      --accent: #38bdf8;
-      --accent-2: #a855f7;
-      --border: #2a3754;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-    header {
-      border-bottom: 1px solid var(--border);
-      background: rgba(11, 15, 25, 0.92);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 16px 0;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-    .brand { font-weight: 700; font-size: 1.15rem; color: var(--text); }
-    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.95rem; }
-    .hero { padding: 64px 0 40px; }
-    .badge {
-      display: inline-block;
-      background: var(--surface-alt);
-      color: var(--accent);
-      border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      margin-bottom: 16px;
-    }
-    h1 { font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.15; margin-bottom: 16px; }
-    .lead { color: var(--muted); font-size: 1.1rem; max-width: 720px; margin-bottom: 28px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; margin: 24px 0; }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 24px;
-    }
-    .card h2, .card h3 { margin-bottom: 10px; font-size: 1.25rem; }
-    .card p { color: var(--muted); margin-bottom: 14px; }
-    .btn {
-      display: inline-block;
-      background: var(--accent);
-      color: #06101c;
-      font-weight: 700;
-      padding: 10px 16px;
-      border-radius: 8px;
-      font-size: 0.95rem;
-    }
-    .btn:hover { text-decoration: none; filter: brightness(1.06); }
-    .btn-secondary {
-      background: transparent;
-      color: var(--text);
-      border: 1px solid var(--border);
-      margin-left: 8px;
-    }
-    section { padding: 36px 0; }
-    details {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px;
-      margin-bottom: 12px;
-    }
-    summary { font-weight: 600; cursor: pointer; }
-    details p { color: var(--muted); margin-top: 10px; }
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0;
-      margin-top: 40px;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-    .disclaimer {
-      background: var(--surface);
-      border-left: 4px solid var(--accent-2);
-      padding: 14px 16px;
-      border-radius: 6px;
-      margin-top: 16px;
-      color: var(--text);
-    }
-  </style>
 </head>
 <body>
-  <header>
+  <a href="#contenido" class="skip-link visually-hidden">Ir al contenido principal</a>
+
+  <header class="site-header">
     <div class="container nav">
-      <a class="brand" href="index.html">Interact2Hack 2027</a>
+      <a class="brand-link" href="index.html">
+        <img src="assets/logo-i2h.png" alt="Interact2Hack" class="brand-logo" />
+      </a>
       <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#fechas">Fechas</a>
-        <a href="#embudos">Rutas de inscripción</a>
-        <a href="#faq">Preguntas frecuentes</a>
+        <a class="on" href="#fechas">Fechas</a>
+        <a href="#embudos">Rutas</a>
+        <a href="#faq">Preguntas</a>
+        <a class="nav-cta" href="#embudos">Pre-registro</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main id="contenido" tabindex="-1">
     <section class="hero">
-      <span class="badge">3.ª Edición · 19 al 21 de febrero de 2027 · USFQ Cumbayá</span>
-      <h1>32 horas construyendo soluciones interactivas en equipo</h1>
-      <p class="lead">
-        Interact2Hack 2027 reúne mentes creativas y técnicas en el campus de Cumbayá de la USFQ, organizado por Diseño de Medios Interactivos y NESTLab. Early Bird del 5 al 20 de enero; inscripción general desde el 21 de enero.
-      </p>
-      <div>
-        <a class="btn" href="uni-atraccion.html" onclick="trackEvent('select_funnel', { funnel: 'universitario', location: 'hero' })">Ruta Universitaria</a>
-        <a class="btn btn-secondary" href="cole-atraccion.html" onclick="trackEvent('select_funnel', { funnel: 'colegio', location: 'hero' })">Ruta Colegio</a>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-photo" style="background-image: url('assets/photo-hero.jpg');" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="chips">
+            <span class="chip on">3.ª Edición</span>
+            <span class="chip">19–21 de febrero de 2027</span>
+            <span class="chip">Campus Cumbayá · USFQ</span>
+          </div>
+          <p class="kicker">Diseño de Medios Interactivos USFQ · NESTLab</p>
+          <h1>32 horas construyendo <span class="lime">soluciones interactivas</span> en equipo</h1>
+          <p class="lead">
+            Interact2Hack 2027 reúne mentes creativas y técnicas en el campus de Cumbayá de la USFQ. Early Bird del 5 al 20 de enero; inscripción general desde el 21 de enero.
+          </p>
+          <div class="ctas">
+            <a class="btn primary" href="uni-atraccion.html" onclick="trackEvent('select_funnel', { funnel: 'universitario', location: 'hero' })">Ruta Universitaria</a>
+            <a class="btn secondary" href="cole-atraccion.html" onclick="trackEvent('select_funnel', { funnel: 'colegio', location: 'hero' })">Ruta Colegio</a>
+          </div>
+        </div>
+
+        <aside class="signal" aria-label="Fechas de registro">
+          <div class="k2">Early Bird</div>
+          <div class="d">5–20 ENE</div>
+          <p>Inscripciones generales desde el 21 de enero de 2027. Pre-registro sin costo.</p>
+        </aside>
       </div>
     </section>
 
-    <section id="fechas">
-      <h2>Hitos clave de la campaña</h2>
-      <div class="grid-2">
-        <article class="card">
-          <h3>Calendario de registro</h3>
-          <p><strong>Early Bird:</strong> 5 al 20 de enero de 2027.</p>
-          <p><strong>Inscripción general:</strong> desde el 21 de enero de 2027.</p>
-          <p><strong>Evento:</strong> 19 al 21 de febrero de 2027 (32 horas en USFQ Cumbayá).</p>
-        </article>
-        <article class="card">
-          <h3>Pre-registro gratuito</h3>
-          <p>Completar el pre-registro en este sitio no tiene costo y te permite recibir información de fechas, retos y preparación según tu perfil.</p>
-        </article>
+    <section class="section-band" id="cifras">
+      <div class="container">
+        <p class="kicker">Ediciones 2025 y 2026</p>
+        <h2>Una comunidad que <span class="lime">crece</span></h2>
+        <div class="stats-row">
+          <div class="statc">
+            <div class="n">247</div>
+            <div class="t">participantes en 2026</div>
+          </div>
+          <div class="statc">
+            <div class="n">55</div>
+            <div class="t">equipos en 2026</div>
+          </div>
+          <div class="statc key">
+            <div class="n">×3,3</div>
+            <div class="t">más mentores vs. 2025</div>
+          </div>
+          <div class="statc">
+            <div class="n">32H</div>
+            <div class="t">de reto en 2027</div>
+          </div>
+        </div>
+        <p class="lead" style="font-size: 13px; margin-top: 18px; margin-bottom: 0;">Fuente: reportes de impacto Interact2Hack (ediciones 2025 y 2026, conteos agregados).</p>
       </div>
     </section>
 
-    <section id="embudos">
-      <h2>Elige tu recorrido según tu etapa</h2>
-      <div class="grid-2">
-        <article class="card">
-          <h3>Embudo 1: Perfil Universitario / Tech-Creativo</h3>
-          <p>Enfocado en portafolio, mentores, networking y proyectos de alto impacto durante 32 horas.</p>
-          <a href="uni-atraccion.html">Atracción</a> ·
-          <a href="uni-interes.html">Interés</a> ·
-          <a href="uni-decision.html">Decisión</a> ·
-          <a href="uni-accion.html">Acción</a>
-        </article>
-        <article class="card">
-          <h3>Embudo 2: Perfil Colegio / Explorador Inicial</h3>
-          <p>Diseñado para dar tu primer paso en tecnología y diseño interactivo, resolver dudas de equipo y pre-registrarte.</p>
-          <a href="cole-atraccion.html">Atracción</a> ·
-          <a href="cole-interes.html">Interés</a> ·
-          <a href="cole-decision.html">Decisión</a> ·
-          <a href="cole-accion.html">Acción</a>
-        </article>
+    <section class="section-band" id="fechas">
+      <div class="container">
+        <p class="kicker">Cronograma 2027</p>
+        <h2>Hitos clave de la campaña</h2>
+
+        <div class="chev cols-5" aria-label="Fases de la campaña">
+          <div class="chev-step">01 <span>Early Bird · 5–20 ene</span></div>
+          <div class="chev-step">02 <span>General · Desde 21 ene</span></div>
+          <div class="chev-step">03 <span>Equipos · Feb</span></div>
+          <div class="chev-step">04 <span>Hackathon · 19–21 feb</span></div>
+          <div class="chev-step">05 <span>Cierre · 21 feb</span></div>
+        </div>
+
+        <div class="grid-2">
+          <article class="card accent-top">
+            <span class="card-num">01</span>
+            <h3>Calendario de registro</h3>
+            <p><strong>Early Bird:</strong> 5 al 20 de enero de 2027.</p>
+            <p><strong>Inscripción general:</strong> desde el 21 de enero de 2027.</p>
+            <p style="margin-bottom: 0;"><strong>Evento:</strong> 19 al 21 de febrero de 2027 (32 horas en USFQ Cumbayá).</p>
+          </article>
+          <article class="card accent-top">
+            <span class="card-num">02</span>
+            <h3>Pre-registro gratuito</h3>
+            <p style="margin-bottom: 0;">Completar el pre-registro en este sitio no tiene costo (USD 0) y te permite recibir recordatorios de fechas, retos y preparación según tu perfil.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="faq">
-      <h2>Preguntas frecuentes</h2>
-      <details>
-        <summary>¿Cuándo y dónde se realiza Interact2Hack 2027?</summary>
-        <p>Se realizará del 19 al 21 de febrero de 2027 en el campus de Cumbayá de la USFQ, con una dinámica de 32 horas.</p>
-      </details>
-      <details>
-        <summary>¿Cuáles son las fechas de Early Bird e inscripción general?</summary>
-        <p>El Early Bird es del 5 al 20 de enero de 2027, y la inscripción general inicia el 21 de enero de 2027.</p>
-      </details>
-      <details>
-        <summary>¿El pre-registro cobra algún valor?</summary>
-        <p>No. El pre-registro es completamente gratuito y no realiza ningún cobro.</p>
-      </details>
+    <section class="section-band" id="embudos">
+      <div class="container">
+        <p class="kicker">Rutas de inscripción</p>
+        <h2>Elige tu recorrido según tu etapa</h2>
+
+        <div class="grid-2">
+          <article class="card accent-top">
+            <span class="card-num">01</span>
+            <h3>Embudo 1: Perfil Universitario / Tech-Creativo</h3>
+            <p>Enfocado en portafolio real, mentoría directa, networking interdisciplinario y prototipos de alto impacto durante 32 horas.</p>
+            <div class="funnel-links">
+              <a href="uni-atraccion.html">1. Atracción</a>
+              <a href="uni-interes.html">2. Interés</a>
+              <a href="uni-decision.html">3. Decisión</a>
+              <a href="uni-accion.html">4. Acción</a>
+            </div>
+          </article>
+          <article class="card accent-top">
+            <span class="card-num">02</span>
+            <h3>Embudo 2: Perfil Colegio / Explorador Inicial</h3>
+            <p>Diseñado para dar tu primer paso en tecnología y diseño interactivo, resolver dudas de nivel técnico y pre-registrarte gratis.</p>
+            <div class="funnel-links">
+              <a href="cole-atraccion.html">1. Atracción</a>
+              <a href="cole-interes.html">2. Interés</a>
+              <a href="cole-decision.html">3. Decisión</a>
+              <a href="cole-accion.html">4. Acción</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="photo-banner">
+          <div class="img" style="background-image: url('assets/photo-equipos.jpg');" aria-hidden="true"></div>
+          <div class="shade" aria-hidden="true"></div>
+          <div class="caption">
+            <p class="kicker" style="margin-bottom: 8px;">Campus Cumbayá · USFQ</p>
+            <h3>Prototipa, valida con mentores y presenta ante el jurado</h3>
+            <p>Cinco retos reales, equipos interdisciplinarios y acompañamiento continuo durante las 32 horas del encuentro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" id="faq">
+      <div class="container">
+        <p class="kicker">Preguntas frecuentes</p>
+        <h2>Dudas rápidas</h2>
+        <details>
+          <summary>¿Cuándo y dónde se realiza Interact2Hack 2027?</summary>
+          <p>Se realizará del 19 al 21 de febrero de 2027 en el campus de Cumbayá de la USFQ, con una dinámica de 32 horas.</p>
+        </details>
+        <details>
+          <summary>¿Cuáles son las fechas de Early Bird e inscripción general?</summary>
+          <p>El Early Bird es del 5 al 20 de enero de 2027, y la inscripción general inicia el 21 de enero de 2027.</p>
+        </details>
+        <details>
+          <summary>¿El pre-registro cobra algún valor?</summary>
+          <p>No. El pre-registro es completamente gratuito y no realiza ningún cobro.</p>
+        </details>
+      </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <p>Proyecto académico de campaña digital · Interact2Hack 2027 (USFQ Cumbayá · 19–21 de febrero de 2027).</p>
+      <div class="cobrand">
+        <div class="cobrand-logos">
+          <img class="i2h" src="assets/logo-i2h.png" alt="Interact2Hack" />
+          <span class="cobrand-sep" aria-hidden="true"></span>
+          <img class="partner" src="assets/logo-usfq-mi.png" alt="USFQ Diseño de Medios Interactivos" />
+          <img class="partner" src="assets/logo-nestlab.png" alt="NESTLab" />
+        </div>
+        <span class="footer-meta">USFQ Cumbayá · 19–21 de febrero de 2027</span>
+      </div>
       <div class="disclaimer" role="note">
-        <strong>Aviso importante:</strong> Este sitio web es un proyecto académico de campaña y <strong>no es el sitio oficial</strong> de Interact2Hack, USFQ ni NESTLab. El pre-registro aquí mostrado es de prueba/académico y no cobra dinero.
+        <strong>Aviso importante</strong>
+        Este sitio web es un proyecto académico de campaña digital y <strong>no es el sitio oficial</strong> de Interact2Hack, USFQ ni NESTLab. El pre-registro aquí mostrado es de prueba/académico y no cobra dinero.
       </div>
     </div>
   </footer>

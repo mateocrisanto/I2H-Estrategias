@@ -6,361 +6,307 @@
   <title>Estrategia de Campaña | Interact2Hack 2027</title>
   <meta name="description" content="Documento interno de estrategia digital para la campaña académica de Interact2Hack 2027." />
   <meta name="robots" content="noindex" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f19'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%2338bdf8'%3EI2H%3C/text%3E%3C/svg%3E" />
-
-  <style>
-    :root {
-      --bg: #0b0f19;
-      --surface: #131a2a;
-      --surface-alt: #1b253b;
-      --text: #f3f6fc;
-      --muted: #b8c4d9;
-      --accent: #38bdf8;
-      --accent-2: #a855f7;
-      --border: #2a3754;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: rgba(11, 15, 25, 0.94);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 14px 0;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-    .nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.95rem; }
-    main { padding: 36px 0 60px; }
-    h1 { font-size: clamp(1.9rem, 3.5vw, 2.7rem); margin-bottom: 10px; }
-    h2 { font-size: 1.6rem; margin: 36px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
-    h3 { font-size: 1.2rem; margin: 16px 0 8px; }
-    p { color: var(--muted); margin-bottom: 12px; }
-    .tag {
-      display: inline-block;
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      color: var(--accent);
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      margin-bottom: 12px;
-    }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin: 18px 0; }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
-    }
-    .avatar-placeholder {
-      width: 64px;
-      height: 64px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      color: #06101c;
-      margin-bottom: 12px;
-    }
-    .table-wrap { overflow-x: auto; margin: 16px 0 28px; }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      font-size: 0.92rem;
-    }
-    th, td {
-      border: 1px solid var(--border);
-      padding: 10px 12px;
-      text-align: left;
-      vertical-align: top;
-    }
-    th { background: var(--surface-alt); color: var(--text); }
-    td { color: var(--muted); }
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 24px 0;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-    .disclaimer {
-      background: var(--surface);
-      border-left: 4px solid var(--accent-2);
-      padding: 12px 16px;
-      border-radius: 6px;
-      margin-top: 12px;
-      color: var(--text);
-    }
-  </style>
+  <link rel="icon" type="image/png" href="assets/icon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Sora:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/brand.css" />
 </head>
 <body>
-  <header>
+  <a href="#contenido" class="skip-link visually-hidden">Ir al contenido principal</a>
+
+  <header class="site-header">
     <div class="container nav">
-      <strong>Estrategia · Interact2Hack 2027</strong>
+      <a class="brand-link" href="index.html">
+        <img src="assets/logo-i2h.png" alt="Interact2Hack" class="brand-logo" />
+      </a>
       <nav class="nav-links" aria-label="Secciones de estrategia">
         <a href="#buyer-persona">1. Buyer Persona</a>
         <a href="#customer-journey">2. Customer Journey</a>
         <a href="#keywords-seo">3. Keywords y GEO/AEO</a>
         <a href="#kpis">4. Plan de KPIs</a>
-        <a href="index.html">Volver al sitio</a>
+        <a class="nav-cta" href="index.html">Volver al sitio</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <span class="tag">Página interna (noindex) · Proyecto académico</span>
-    <h1>Estrategia de la campaña digital — Interact2Hack 2027</h1>
-    <p>
-      Hackathon de 32 horas organizado por Diseño de Medios Interactivos de la USFQ y NESTLab. Evento: <strong>19 al 21 de febrero de 2027</strong> (Campus Cumbayá). Early Bird: <strong>5 al 20 de enero de 2027</strong>. Inscripción general: <strong>desde el 21 de enero de 2027</strong>.
-    </p>
+  <main id="contenido" tabindex="-1">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="chips">
+            <span class="chip on">Documento interno (noindex)</span>
+            <span class="chip">Proyecto académico</span>
+          </div>
+          <p class="kicker">Estrategia Digital · Señal Neón</p>
+          <h1>Estrategia de la campaña <span class="lime">Interact2Hack 2027</span></h1>
+          <p class="lead">
+            Hackathon de 32 horas organizado por Diseño de Medios Interactivos de la USFQ y NESTLab. Evento: <strong>19 al 21 de febrero de 2027</strong> (Campus Cumbayá). Early Bird: <strong>5 al 20 de enero de 2027</strong>. Inscripción general: <strong>desde el 21 de enero de 2027</strong>.
+          </p>
+        </div>
+
+        <aside class="signal" aria-label="Resumen operativo">
+          <div class="k2">Fases de campaña</div>
+          <div class="d">6 ETAPAS</div>
+          <p>2 Buyer Personas · 2 Embudos · GA4 + Brevo CRM.</p>
+        </aside>
+      </div>
+    </section>
 
     <!-- 1. BUYER PERSONA -->
-    <section id="buyer-persona">
-      <h2>1. Buyer Persona (2 perfiles diferenciados)</h2>
-      <div class="grid-2">
-        <article class="card">
-          <div class="avatar-placeholder" aria-hidden="true">BP1</div>
-          <h3>Mateo Torres (Perfil Universitario / Tech-Creativo)</h3>
-          <p><strong>Edad / Ciudad:</strong> 21 años, Quito (Cumbayá).</p>
-          <p><strong>Contexto:</strong> Estudiante de 5.º semestre de Diseño de Medios Interactivos o Ingeniería en Sistemas.</p>
-          <p><strong>Objetivos:</strong> Construir un proyecto real para portafolio, hacer networking con mentores y competir por premios.</p>
-          <p><strong>Frustraciones / Objeciones:</strong> "¿Me alcanzará el tiempo con mis clases? ¿Ya necesito tener equipo armado?"</p>
-          <p><strong>Canales:</strong> LinkedIn, Instagram, Discord, ChatGPT y Google.</p>
-          <p><strong>Frase:</strong> <em>"Quiero un reto de 32 horas que sí sume a mi portafolio real."</em></p>
-          <p><strong>Propuesta de valor:</strong> Mentoría directa, colaboración interdisciplinaria y visibilidad en NESTLab.</p>
-        </article>
+    <section class="section-band" id="buyer-persona">
+      <div class="container">
+        <p class="kicker">01 · Buyer Persona</p>
+        <h2>2 perfiles diferenciados</h2>
+        <div class="grid-2">
+          <article class="card accent-top">
+            <div class="avatar-badge" aria-hidden="true">BP1</div>
+            <h3>Mateo Torres (Perfil Universitario / Tech-Creativo)</h3>
+            <p><strong>Edad / Ciudad:</strong> 21 años, Quito (Cumbayá).</p>
+            <p><strong>Contexto:</strong> Estudiante de 5.º semestre de Diseño de Medios Interactivos o Ingeniería en Sistemas.</p>
+            <p><strong>Objetivos:</strong> Construir un proyecto real para portafolio, hacer networking con mentores y competir por premios.</p>
+            <p><strong>Frustraciones / Objeciones:</strong> "¿Me alcanzará el tiempo con mis clases? ¿Ya necesito tener equipo armado?"</p>
+            <p><strong>Canales:</strong> LinkedIn, Instagram, Discord, ChatGPT y Google.</p>
+            <p><strong>Frase:</strong> <em>"Quiero un reto de 32 horas que sí sume a mi portafolio real."</em></p>
+            <p style="margin-bottom: 0;"><strong>Propuesta de valor:</strong> Mentoría directa, colaboración interdisciplinaria y visibilidad en NESTLab.</p>
+          </article>
 
-        <article class="card">
-          <div class="avatar-placeholder" aria-hidden="true">BP2</div>
-          <h3>Sofía Morales (Perfil Colegio / Explorador Inicial)</h3>
-          <p><strong>Edad / Ciudad:</strong> 17 años, Quito / Valles.</p>
-          <p><strong>Contexto:</strong> Estudiante de 3.º de Bachillerato interesada en tecnología, videojuegos y diseño.</p>
-          <p><strong>Objetivos:</strong> Probar si le gustan las carreras creativas/tecnológicas antes de entrar a la universidad y vivir su primer hackathon.</p>
-          <p><strong>Frustraciones / Objeciones:</strong> "No sé programar lo suficiente y me da miedo quedarme atrás."</p>
-          <p><strong>Canales:</strong> TikTok, Instagram Reels, orientadores vocacionales, Gemini y YouTube.</p>
-          <p><strong>Frase:</strong> <em>"Me encanta crear, pero no sé si necesito saber programar mucho para ir."</em></p>
-          <p><strong>Propuesta de valor:</strong> Un espacio guiado para aprender haciendo en equipo, sin exigir nivel avanzado previo.</p>
-        </article>
+          <article class="card accent-top">
+            <div class="avatar-badge" aria-hidden="true">BP2</div>
+            <h3>Sofía Morales (Perfil Colegio / Explorador Inicial)</h3>
+            <p><strong>Edad / Ciudad:</strong> 17 años, Quito / Valles.</p>
+            <p><strong>Contexto:</strong> Estudiante de 3.º de Bachillerato interesada en tecnología, videojuegos y diseño.</p>
+            <p><strong>Objetivos:</strong> Probar si le gustan las carreras creativas/tecnológicas antes de entrar a la universidad y vivir su primer hackathon.</p>
+            <p><strong>Frustraciones / Objeciones:</strong> "No sé programar lo suficiente y me da miedo quedarme atrás."</p>
+            <p><strong>Canales:</strong> TikTok, Instagram Reels, orientadores vocacionales, Gemini y YouTube.</p>
+            <p><strong>Frase:</strong> <em>"Me encanta crear, pero no sé si necesito saber programar mucho para ir."</em></p>
+            <p style="margin-bottom: 0;"><strong>Propuesta de valor:</strong> Un espacio guiado para aprender haciendo en equipo, sin exigir nivel avanzado previo.</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- 2. CUSTOMER JOURNEY -->
-    <section id="customer-journey">
-      <h2>2. Customer Journey (6 fases de campaña)</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Fase y periodo</th>
-              <th>Piensa / Hace (BP1 & BP2)</th>
-              <th>Canales</th>
-              <th>Página del embudo</th>
-              <th>Acción en Brevo (CRM)</th>
-              <th>KPI asociado</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Expectativa</strong><br>Dic – 4 ene</td>
-              <td>Descubre el evento y se pregunta si es para su perfil.</td>
-              <td>Instagram, TikTok, LinkedIn, Google</td>
-              <td><code>uni-atraccion.html</code> / <code>cole-atraccion.html</code></td>
-              <td>Lista <code>Leads_Expectativa</code></td>
-              <td>Sesiones nuevas por embudo</td>
-            </tr>
-            <tr>
-              <td><strong>Early Bird</strong><br>5 – 20 ene</td>
-              <td>Compara fechas, beneficios y decide aprovechar el periodo Early Bird.</td>
-              <td>Correo, Reels, Discord, Búsqueda</td>
-              <td><code>uni-interes.html</code> / <code>cole-interes.html</code></td>
-              <td>Secuencia Early Bird (3 correos) + Pipeline <em>Interesado</em></td>
-              <td>CTR de correos / Pre-registros</td>
-            </tr>
-            <tr>
-              <td><strong>Inscripción general</strong><br>Desde 21 ene</td>
-              <td>Resuelve objeciones (equipo, nivel técnico) y envía pre-registro.</td>
-              <td>Sitio web, WhatsApp, Correo</td>
-              <td><code>uni-decision.html</code> → <code>uni-accion.html</code> / <code>cole-accion.html</code></td>
-              <td>Lista <code>Preregistrados_2027</code> + Pipeline <em>Pre-registrado</em></td>
-              <td>Tasa de conversión de formulario</td>
-            </tr>
-            <tr>
-              <td><strong>Previo al evento</strong><br>12 – 18 feb</td>
-              <td>Prepara herramientas, equipo y dudas logísticas para USFQ Cumbayá.</td>
-              <td>Correo, Discord</td>
-              <td><code>gracias.html</code> / Home</td>
-              <td>Correo recordatorio logístico</td>
-              <td>Tasa de apertura recordatorio</td>
-            </tr>
-            <tr>
-              <td><strong>Evento</strong><br>19 – 21 feb</td>
-              <td>Participa durante 32 horas, prototipa y presenta con mentores.</td>
-              <td>Presencial (USFQ Cumbayá)</td>
-              <td>Home (FAQ)</td>
-              <td>Etapa Pipeline <em>Asistente</em></td>
-              <td>Asistencia efectiva (check-in)</td>
-            </tr>
-            <tr>
-              <td><strong>Post-evento</strong><br>Desde 22 feb</td>
-              <td>Comparte resultados en portafolio y redes, recomienda la edición siguiente.</td>
-              <td>LinkedIn, Instagram, Correo</td>
-              <td>Home</td>
-              <td>Lista <code>Alumni_I2H</code> + Encuesta</td>
-              <td>Menciones / Visibilidad en IA</td>
-            </tr>
-          </tbody>
-        </table>
+    <section class="section-band" id="customer-journey">
+      <div class="container">
+        <p class="kicker">02 · Customer Journey</p>
+        <h2>6 fases de campaña</h2>
+        <div class="table-wrap">
+          <table class="i2h-table">
+            <thead>
+              <tr>
+                <th scope="col">Fase y periodo</th>
+                <th scope="col">Piensa / Hace (BP1 &amp; BP2)</th>
+                <th scope="col">Canales</th>
+                <th scope="col">Página del embudo</th>
+                <th scope="col">Acción en Brevo (CRM)</th>
+                <th scope="col">KPI asociado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Expectativa</strong><br>Dic – 4 ene</td>
+                <td>Descubre el evento y se pregunta si es para su perfil.</td>
+                <td>Instagram, TikTok, LinkedIn, Google</td>
+                <td><code>uni-atraccion.html</code> / <code>cole-atraccion.html</code></td>
+                <td>Lista <code>Leads_Expectativa</code></td>
+                <td>Sesiones nuevas por embudo</td>
+              </tr>
+              <tr>
+                <td><strong>Early Bird</strong><br>5 – 20 ene</td>
+                <td>Compara fechas, beneficios y decide aprovechar el periodo Early Bird.</td>
+                <td>Correo, Reels, Discord, Búsqueda</td>
+                <td><code>uni-interes.html</code> / <code>cole-interes.html</code></td>
+                <td>Secuencia Early Bird (3 correos) + Pipeline <em>Interesado</em></td>
+                <td>CTR de correos / Pre-registros</td>
+              </tr>
+              <tr>
+                <td><strong>Inscripción general</strong><br>Desde 21 ene</td>
+                <td>Resuelve objeciones (equipo, nivel técnico) y envía pre-registro.</td>
+                <td>Sitio web, WhatsApp, Correo</td>
+                <td><code>uni-decision.html</code> → <code>uni-accion.html</code> / <code>cole-accion.html</code></td>
+                <td>Lista <code>Preregistrados_2027</code> + Pipeline <em>Pre-registrado</em></td>
+                <td>Tasa de conversión de formulario</td>
+              </tr>
+              <tr>
+                <td><strong>Previo al evento</strong><br>12 – 18 feb</td>
+                <td>Prepara herramientas, equipo y dudas logísticas para USFQ Cumbayá.</td>
+                <td>Correo, Discord</td>
+                <td><code>gracias.html</code> / Home</td>
+                <td>Correo recordatorio logístico</td>
+                <td>Tasa de apertura recordatorio</td>
+              </tr>
+              <tr>
+                <td><strong>Evento</strong><br>19 – 21 feb</td>
+                <td>Participa durante 32 horas, prototipa y presenta con mentores.</td>
+                <td>Presencial (USFQ Cumbayá)</td>
+                <td>Home (FAQ)</td>
+                <td>Etapa Pipeline <em>Asistente</em></td>
+                <td>Asistencia efectiva (check-in)</td>
+              </tr>
+              <tr>
+                <td><strong>Post-evento</strong><br>Desde 22 feb</td>
+                <td>Comparte resultados en portafolio y redes, recomienda la edición siguiente.</td>
+                <td>LinkedIn, Instagram, Correo</td>
+                <td>Home</td>
+                <td>Lista <code>Alumni_I2H</code> + Encuesta</td>
+                <td>Menciones / Visibilidad en IA</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
     <!-- 3. KEYWORDS Y GEO/AEO -->
-    <section id="keywords-seo">
-      <h2>3. Investigación de Keywords, Preguntas y GEO/AEO</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Término o pregunta</th>
-              <th>Intención</th>
-              <th>Buyer Persona</th>
-              <th>Etapa</th>
-              <th>Página destino</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>¿Qué es un hackathon y para qué sirve?</td>
-              <td>Informativa</td>
-              <td>Colegio</td>
-              <td>Atracción</td>
-              <td><code>cole-atraccion.html</code></td>
-            </tr>
-            <tr>
-              <td>hackathon Quito 2027</td>
-              <td>Informativa / Comparativa</td>
-              <td>Universitario</td>
-              <td>Atracción</td>
-              <td><code>uni-atraccion.html</code></td>
-            </tr>
-            <tr>
-              <td>hackathon 32 horas USFQ Cumbayá</td>
-              <td>Informativa / Comparativa</td>
-              <td>Ambos</td>
-              <td>Interés</td>
-              <td><code>uni-interes.html</code> / <code>cole-interes.html</code></td>
-            </tr>
-            <tr>
-              <td>¿Necesito saber programar para participar?</td>
-              <td>Comparativa</td>
-              <td>Colegio</td>
-              <td>Decisión</td>
-              <td><code>cole-decision.html</code></td>
-            </tr>
-            <tr>
-              <td>¿Puedo participar sin equipo en Interact2Hack?</td>
-              <td>Comparativa</td>
-              <td>Universitario</td>
-              <td>Decisión</td>
-              <td><code>uni-decision.html</code></td>
-            </tr>
-            <tr>
-              <td>Inscripción Interact2Hack 2027 Early Bird</td>
-              <td>Acción</td>
-              <td>Ambos</td>
-              <td>Acción</td>
-              <td><code>uni-accion.html</code> / <code>cole-accion.html</code></td>
-            </tr>
-          </tbody>
-        </table>
+    <section class="section-band" id="keywords-seo">
+      <div class="container">
+        <p class="kicker">03 · Keywords y GEO/AEO</p>
+        <h2>Investigación de Keywords y Preguntas</h2>
+        <div class="table-wrap">
+          <table class="i2h-table">
+            <thead>
+              <tr>
+                <th scope="col">Término o pregunta</th>
+                <th scope="col">Intención</th>
+                <th scope="col">Buyer Persona</th>
+                <th scope="col">Etapa</th>
+                <th scope="col">Página destino</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>¿Qué es un hackathon y para qué sirve?</td>
+                <td>Informativa</td>
+                <td>Colegio</td>
+                <td>Atracción</td>
+                <td><code>cole-atraccion.html</code></td>
+              </tr>
+              <tr>
+                <td>hackathon Quito 2027</td>
+                <td>Informativa / Comparativa</td>
+                <td>Universitario</td>
+                <td>Atracción</td>
+                <td><code>uni-atraccion.html</code></td>
+              </tr>
+              <tr>
+                <td>hackathon 32 horas USFQ Cumbayá</td>
+                <td>Informativa / Comparativa</td>
+                <td>Ambos</td>
+                <td>Interés</td>
+                <td><code>uni-interes.html</code> / <code>cole-interes.html</code></td>
+              </tr>
+              <tr>
+                <td>¿Necesito saber programar para participar?</td>
+                <td>Comparativa</td>
+                <td>Colegio</td>
+                <td>Decisión</td>
+                <td><code>cole-decision.html</code></td>
+              </tr>
+              <tr>
+                <td>¿Puedo participar sin equipo en Interact2Hack?</td>
+                <td>Comparativa</td>
+                <td>Universitario</td>
+                <td>Decisión</td>
+                <td><code>uni-decision.html</code></td>
+              </tr>
+              <tr>
+                <td>Inscripción Interact2Hack 2027 Early Bird</td>
+                <td>Acción</td>
+                <td>Ambos</td>
+                <td>Acción</td>
+                <td><code>uni-accion.html</code> / <code>cole-accion.html</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="rule">
+          <b>Implementación GEO/AEO</b>
+          <span>JSON-LD de <code>Event</code> y <code>FAQPage</code> en HTML, respuestas directas en <code>details/summary</code>, <code>robots.txt</code>, <code>sitemap.xml</code> y <code>llms.txt</code>.</span>
+        </div>
       </div>
-      <p><strong>Implementación GEO/AEO:</strong> JSON-LD de <code>Event</code> y <code>FAQPage</code> en HTML, respuestas directas en <code>details/summary</code>, <code>robots.txt</code>, <code>sitemap.xml</code> y <code>llms.txt</code>.</p>
     </section>
 
     <!-- 4. KPIS -->
-    <section id="kpis">
-      <h2>4. Plan de KPIs</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Objetivo</th>
-              <th>KPI</th>
-              <th>Meta</th>
-              <th>Fuente</th>
-              <th>Frecuencia</th>
-              <th>Decisión si no se cumple</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Adquisición</td>
-              <td>Sesiones nuevas por embudo</td>
-              <td>150+ sesiones por embudo antes del 20 ene</td>
-              <td>GA4</td>
-              <td>Semanal</td>
-              <td>Reforzar contenido en Reels/LinkedIn y ajustar titulares H1.</td>
-            </tr>
-            <tr>
-              <td>Conversión</td>
-              <td>Tasa de pre-registro (<code>generate_lead</code>)</td>
-              <td>≥ 8% en páginas de acción</td>
-              <td>GA4</td>
-              <td>Semanal</td>
-              <td>Simplificar campos del formulario y destacar "sin cobros".</td>
-            </tr>
-            <tr>
-              <td>CRM</td>
-              <td>CTR de secuencias en Brevo</td>
-              <td>≥ 12% en correos de Early Bird</td>
-              <td>Brevo</td>
-              <td>Por envío</td>
-              <td>Probar nuevo asunto (A/B) y acortar el llamado a la acción.</td>
-            </tr>
-            <tr>
-              <td>Visibilidad SEO/GEO</td>
-              <td>Puntaje SEO Lighthouse y mención en IA</td>
-              <td>100/100 SEO y mención correcta de fechas en IAs</td>
-              <td>Lighthouse / ChatGPT / Gemini</td>
-              <td>Quincenal</td>
-              <td>Ampliar FAQPage y revisar consistencia de datos en <code>llms.txt</code>.</td>
-            </tr>
-            <tr>
-              <td>Retención</td>
-              <td>Tasa de avance en pipeline</td>
-              <td>≥ 30% de leads avanzando a <em>Pre-registrado</em></td>
-              <td>Brevo Pipeline</td>
-              <td>Semanal</td>
-              <td>Activar correo de recordatorio con respuesta a objeciones frecuentes.</td>
-            </tr>
-          </tbody>
-        </table>
+    <section class="section-band" id="kpis">
+      <div class="container">
+        <p class="kicker">04 · Medición</p>
+        <h2>Plan de KPIs</h2>
+        <div class="table-wrap">
+          <table class="i2h-table">
+            <thead>
+              <tr>
+                <th scope="col">Objetivo</th>
+                <th scope="col">KPI</th>
+                <th scope="col">Meta</th>
+                <th scope="col">Fuente</th>
+                <th scope="col">Frecuencia</th>
+                <th scope="col">Decisión si no se cumple</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Adquisición</strong></td>
+                <td>Sesiones nuevas por embudo</td>
+                <td>150+ sesiones por embudo antes del 20 ene</td>
+                <td>GA4</td>
+                <td>Semanal</td>
+                <td>Reforzar contenido en Reels/LinkedIn y ajustar titulares H1.</td>
+              </tr>
+              <tr>
+                <td><strong>Conversión</strong></td>
+                <td>Tasa de pre-registro (<code>generate_lead</code>)</td>
+                <td>≥ 8% en páginas de acción</td>
+                <td>GA4</td>
+                <td>Semanal</td>
+                <td>Simplificar campos del formulario y destacar "sin cobros".</td>
+              </tr>
+              <tr>
+                <td><strong>CRM</strong></td>
+                <td>CTR de secuencias en Brevo</td>
+                <td>≥ 12% en correos de Early Bird</td>
+                <td>Brevo</td>
+                <td>Por envío</td>
+                <td>Probar nuevo asunto (A/B) y acortar el llamado a la acción.</td>
+              </tr>
+              <tr>
+                <td><strong>Visibilidad SEO/GEO</strong></td>
+                <td>Puntaje SEO Lighthouse y mención en IA</td>
+                <td>100/100 SEO y mención correcta de fechas en IAs</td>
+                <td>Lighthouse / ChatGPT / Gemini</td>
+                <td>Quincenal</td>
+                <td>Ampliar FAQPage y revisar consistencia de datos en <code>llms.txt</code>.</td>
+              </tr>
+              <tr>
+                <td><strong>Retención</strong></td>
+                <td>Tasa de avance en pipeline</td>
+                <td>≥ 30% de leads avanzando a <em>Pre-registrado</em></td>
+                <td>Brevo Pipeline</td>
+                <td>Semanal</td>
+                <td>Activar correo de recordatorio con respuesta a objeciones frecuentes.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <p>Documento interno de estrategia · Interact2Hack 2027 (USFQ Cumbayá · 19–21 de febrero de 2027).</p>
-      <div class="disclaimer">
-        <strong>Aviso:</strong> Este sitio es un proyecto académico y no es el sitio oficial de Interact2Hack, USFQ ni NESTLab. El pre-registro no cobra ningún valor.
+      <div class="cobrand">
+        <div class="cobrand-logos">
+          <img class="i2h" src="assets/logo-i2h.png" alt="Interact2Hack" />
+          <span class="cobrand-sep" aria-hidden="true"></span>
+          <img class="partner" src="assets/logo-usfq-mi.png" alt="USFQ Diseño de Medios Interactivos" />
+          <img class="partner" src="assets/logo-nestlab.png" alt="NESTLab" />
+        </div>
+        <span class="footer-meta">Documento interno de estrategia · USFQ Cumbayá · 19–21 feb 2027</span>
+      </div>
+      <div class="disclaimer" role="note">
+        <strong>Aviso</strong>
+        Este sitio es un proyecto académico y no es el sitio oficial de Interact2Hack, USFQ ni NESTLab. El pre-registro no cobra ningún valor.
       </div>
     </div>
   </footer>
