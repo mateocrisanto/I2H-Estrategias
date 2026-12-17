@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinámica de 32 horas, mentores y retos | Interact2Hack 2027</title>
+  <meta name="description" content="Conoce la dinámica de 32 horas, mentoría y enfoque interdisciplinario de Interact2Hack 2027 (19 al 21 de febrero de 2027, USFQ Cumbayá)." />
+  <link rel="canonical" href="https://mateocrisanto.github.io/interact2hack-2027/uni-interes.html" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-I2H2027XXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-I2H2027XXX');
+    gtag('event', 'funnel_step_view', { funnel: 'universitario', stage: 'interes' });
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0f19; --surface: #131a2a; --text: #f3f6fc;
+      --muted: #b8c4d9; --accent: #38bdf8; --accent-2: #a855f7; --border: #2a3754;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+    header { border-bottom: 1px solid var(--border); padding: 16px 0; }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .steps { display: flex; gap: 12px; font-size: 0.9rem; flex-wrap: wrap; }
+    .active-step { font-weight: 700; text-decoration: underline; }
+    main { padding: 44px 0; }
+    h1 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); line-height: 1.2; margin-bottom: 14px; }
+    p, li { color: var(--muted); margin-bottom: 12px; }
+    ul { padding-left: 20px; margin-bottom: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin: 20px 0; }
+    .btn { display: inline-block; background: var(--accent); color: #06101c; font-weight: 700; padding: 11px 18px; border-radius: 8px; }
+    .btn:hover { text-decoration: none; }
+    footer { border-top: 1px solid var(--border); padding: 24px 0; color: var(--muted); font-size: 0.9rem; }
+    .disclaimer { background: var(--surface); border-left: 4px solid var(--accent-2); padding: 12px 16px; border-radius: 6px; margin-top: 12px; color: var(--text); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html"><strong>Interact2Hack 2027</strong></a>
+      <nav class="steps" aria-label="Etapas del embudo universitario">
+        <a href="uni-atraccion.html">1. Atracción</a>
+        <a class="active-step" href="uni-interes.html">2. Interés</a>
+        <a href="uni-decision.html">3. Decisión</a>
+        <a href="uni-accion.html">4. Acción</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Qué ocurre durante las 32 horas en USFQ Cumbayá</h1>
+    <p>
+      Organizado por Diseño de Medios Interactivos de la USFQ y NESTLab, el evento del <strong>19 al 21 de febrero de 2027</strong> combina trabajo en equipo, guía de mentores y validación práctica.
+    </p>
+
+    <div class="card">
+      <h2>Lo que aporta a tu perfil universitario</h2>
+      <ul>
+        <li><strong>Colaboración interdisciplinaria:</strong> une diseño interactivo, desarrollo, narrativa y resolución de problemas bajo presión de tiempo.</li>
+        <li><strong>Retroalimentación directa:</strong> contrasta tus decisiones de producto o prototipo con mentores y jueces.</li>
+        <li><strong>Fechas claras de campaña:</strong> Early Bird del 5 al 20 de enero e inscripción general desde el 21 de enero de 2027.</li>
+      </ul>
+      <a class="btn" href="uni-decision.html" onclick="gtag('event', 'funnel_next_click', { funnel: 'universitario', from_stage: 'interes', to_stage: 'decision' })">Resolver dudas antes de inscribirme</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Embudo Universitario · Interact2Hack 2027 (USFQ Cumbayá · 19–21 de febrero de 2027).</p>
+      <div class="disclaimer">
+        <strong>Aviso:</strong> Este sitio es un proyecto académico y no es el sitio oficial de Interact2Hack, USFQ ni NESTLab. El pre-registro no cobra ningún valor.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
