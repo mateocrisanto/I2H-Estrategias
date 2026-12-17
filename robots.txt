@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mateocrisanto.github.io/interact2hack-2027/sitemap.xml
